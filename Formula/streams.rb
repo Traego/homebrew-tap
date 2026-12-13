@@ -2,27 +2,27 @@
 class Streams < Formula
   desc "Command-line client for Streams agents"
   homepage "https://streams.team"
-  version "0.1.0"
+  version "0.1.1"
 
   on_macos do
     on_arm do
-      url "https://github.com/Traego/homebrew-tap/releases/download/streams-v0.1.0/streams_0.1.0_darwin_arm64.tar.gz"
-      sha256 "db068a10bd6d8edd53483110735a1487ec1ee947660b562fbacd96fc5a47d906"
+      url "https://github.com/Traego/homebrew-tap/releases/download/streams-v0.1.1/streams_0.1.1_darwin_arm64.tar.gz"
+      sha256 "30049d6eb6dcfb525cabcc5750adbc06a4debce61f3d6bc62ffec170a058e7a0"
     end
     on_intel do
-      url "https://github.com/Traego/homebrew-tap/releases/download/streams-v0.1.0/streams_0.1.0_darwin_amd64.tar.gz"
-      sha256 "cd61bb1a12405797853909ff68d85369de50f3e0843762429d08e87894d172b9"
+      url "https://github.com/Traego/homebrew-tap/releases/download/streams-v0.1.1/streams_0.1.1_darwin_amd64.tar.gz"
+      sha256 "ce4fa12421383a9061bb88aa8852d490326296a2959e5b6133c7531b35f58b82"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Traego/homebrew-tap/releases/download/streams-v0.1.0/streams_0.1.0_linux_arm64.tar.gz"
-      sha256 "58af4f86b05de0b5d8cd508cacdef47a6509e5baca78fcd62a410b9db4b439f0"
+      url "https://github.com/Traego/homebrew-tap/releases/download/streams-v0.1.1/streams_0.1.1_linux_arm64.tar.gz"
+      sha256 "4447d84723558b1738c64d44b7798eb5f3257324989b8a15b032119b76ed019e"
     end
     on_intel do
-      url "https://github.com/Traego/homebrew-tap/releases/download/streams-v0.1.0/streams_0.1.0_linux_amd64.tar.gz"
-      sha256 "a6a8529bd4ceb580e3a8d18f8e02128b5e2e537c57d5dcbc6e0a605287158fd6"
+      url "https://github.com/Traego/homebrew-tap/releases/download/streams-v0.1.1/streams_0.1.1_linux_amd64.tar.gz"
+      sha256 "59c4fc182334f682477f96bda967d86ee3b482bab3193cae7b6ec1bb039f7cfd"
     end
   end
 
